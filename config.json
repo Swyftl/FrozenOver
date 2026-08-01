@@ -1,5 +1,7 @@
 {
-  "version": "1",
-  "windows_url": "https://github.com/Swyftl/FrozenOver/releases/download/V0.1.0/FrozenOver-windows.zip",
+  "version": "v0.2.0",
+  "windows_url": "https://github.com/Swyftl/FrozenOver/releases/download/V0.2.0/FrozenOver-windows.zip",
   "windows_exe": "FrozenOver-windows.exe",
+  "linux_url": "https://github.com/Swyftl/FrozenOver/releases/download/V0.2.0/FrozenOver-linux.zip",
+  "linux_exe": "FrozenOver-linux.x86_64",
 }
